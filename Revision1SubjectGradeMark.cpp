@@ -7,27 +7,27 @@ int main() {
     string status;
 
     cout << "Enter your subject mark: ";
-	  cin >> mark;
+	cin >> mark;
 	
-	  if (((cin.fail()) || (mark < 0))|| (mark > 100)){
+	if (((cin.fail()) || (mark < 0))|| (mark > 100)){
 		   cout << "\nInvalid Mark.";
-	  }else{
-		   if (mark >= 90) {
+	}else{
+	   if (mark >= 90) {
 	        grade = 'A';
-		   } else if (mark >= 70) {
+	   } else if (mark >= 70) {
 	        grade = 'B';
-	     } else if (mark >= 50) {
+	   } else if (mark >= 50) {
 	        grade = 'C';
-	     } else if (mark >= 40) {
+	   } else if (mark >= 40) {
 	        grade = 'D';
-	     } else {
+	   } else {
 	        grade = 'E';
        }
       
 		 cout << "Subject Info: " << endl
-		     << "Mark: " << mark << endl
-		     << "Grade: " << grade << endl
-		     << "Status: " << status << endl;
+		      << "Mark: " << mark << endl
+		      << "Grade: " << grade << endl
+		      << "Status: " << status << endl;
      }
      return 0;
 }
